@@ -1,7 +1,7 @@
 module.exports = {
-    token: "",
-    channel: "833853700803264555",
-    messageTemplate: "Slaw @everyone, **{author}** Vedio nwe bllawkrayawa✅ **{title}**!\n{url}",
-    channel_id: "UCFbWvTkRe8Fq2aXmnIvLp9A",
+    token: "ODkwMzYzMjU3MDI0NTU3MDc3.YUutZg.PGYlX5oq84glPDNXLTV-HBmPnJI",
+    channel: "889997015759613972",
+    messageTemplate: "Slaw @everyone, **{author}** Vedioy Nwe Blaw Krayawa✅ **{title}**!\n{url}",
+    channel_id: "UCy5hA7P1TictLQnIGse2PKg",
     watchInterval: 30000
 }
